@@ -21,28 +21,27 @@
   foreground = "#DCC9BC"          # Primary text color used across Omarchy templates
   background = "#1A1515"          # Default background for terminals and themed UI surfaces
 
-  selection_foreground = "#2d2424" # Text color for selections
-  selection_background = "#DCC9BC" # Selection background used in terminal templates
+  selection_foreground = "#DCC9BC" # base05 - Selected text
+  selection_background = "#453636" # base02 - Canonical selection surface
 
-  # Base16-aligned 16-color palette.
-  # Omarchy templates map these to terminal color0-15 and Base16 base00-base0F.
-  color0  = "#1A1515"  # base00 - Deep background; primary canvas for terminals
-  color1  = "#F07342"  # base08 - Error/critical accents
-  color2  = "#959A6B"  # base0B - Success/positive accents
-  color3  = "#E39C45"  # base0A - Warning/attention accents
-  color4  = "#756D94"  # base0D - Primary accent (links, active, emphasis)
-  color5  = "#7B3D79"  # base0E - Secondary accent (special highlights)
-  color6  = "#AE3F82"  # base0C - Informational accents
-  color7  = "#DCC9BC"  # base05 - Default foreground for terminal text
+  # Canonical Base16 -> ANSI mapping from Biscuit de Mar Dark.
+  color0  = "#1A1515"  # base00
+  color1  = "#F07342"  # base08
+  color2  = "#768F80"  # base0B
+  color3  = "#959A6B"  # base0A
+  color4  = "#614F76"  # base0D
+  color5  = "#7B3D79"  # base0E
+  color6  = "#756D94"  # base0C
+  color7  = "#DCC9BC"  # base05
 
-  color8  = "#453636"  # base03 - Dim text, inactive UI, subtle borders
-  color9  = "#CF223E"  # base08 - Bright/error variant
-  color10 = "#959A6B"  # base0B - Bright/success variant
-  color11 = "#E39C45"  # base0A - Bright/warning variant
-  color12 = "#756D94"  # base0D - Bright primary accent variant
-  color13 = "#7B3D79"  # base0E - Bright secondary accent variant
-  color14 = "#AE3F82"  # base0C - Bright informational accent variant
-  color15 = "#ffe9c7"  # base07 - Highest-contrast text
+  color8  = "#725A5A"  # base03
+  color9  = "#F07342"  # base08
+  color10 = "#768F80"  # base0B
+  color11 = "#959A6B"  # base0A
+  color12 = "#614F76"  # base0D
+  color13 = "#7B3D79"  # base0E
+  color14 = "#756D94"  # base0C
+  color15 = "#CF223E"  # base07
 
 #  ______   __       ______                                       
 # /_____/\ /_/\     /_____/\                                      
@@ -59,29 +58,30 @@
 #     \_____\/   \_____\/ \_______\/ \_____\/ \_______\/ \_____\/ 
 #                                                                 
 
-# Omarchy 4 semantic palette roles. Keep these aligned with color0-color15.
+# Omarchy 4 semantic roles mapped only from the official Biscuit de Mar Dark slots.
 mode = "dark"
-lighter_background = "#1A1515"
-dark_background = "#141010"
-darker_background = "#0d0b0b"
-selection = "#DCC9BC"
-muted = "#453636"
-dark_foreground = "#453636"
-light_foreground = "#DCC9BC"
-bright_foreground = "#ffe9c7"
-red = "#F07342"
-green = "#959A6B"
-yellow = "#E39C45"
-blue = "#756D94"
-magenta = "#7B3D79"
-cyan = "#AE3F82"
-orange = "#E39C45"
-brown = "#724e23"
-bright_red = "#CF223E"
-bright_green = "#959A6B"
-bright_yellow = "#E39C45"
-bright_blue = "#756D94"
-bright_magenta = "#7B3D79"
-bright_cyan = "#AE3F82"
+lighter_background = "#2D2424" # base01
+dark_background = "#1A1515" # base00
+darker_background = "#1A1515" # base00
+selection = "#453636" # base02
+muted = "#725A5A" # base03
+dark_foreground = "#9C8181" # base04
+light_foreground = "#FFE9C7" # base06
+bright_foreground = "#FFE9C7" # base06; base07 is canonical Crimson
+red = "#F07342" # base08
+orange = "#E39C45" # base09
+yellow = "#959A6B" # base0A
+green = "#768F80" # base0B
+cyan = "#756D94" # base0C
+blue = "#614F76" # base0D
+magenta = "#7B3D79" # base0E
+brown = "#AE3F82" # base0F
+bright_red = "#F07342" # base08
+bright_yellow = "#959A6B" # base0A
+bright_green = "#768F80" # base0B
+bright_cyan = "#756D94" # base0C
+bright_blue = "#614F76" # base0D
+bright_magenta = "#7B3D79" # base0E
+hyprland_active_border = "#AE3F82 #AE3F82 #AE3F82 #AE3F82 #E39C45 #AE3F82 #AE3F82 #AE3F82 35deg"
 active_border_color = "#AE3F82"
 active_tab_background = "#AE3F82"

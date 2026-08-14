@@ -1,6 +1,6 @@
-name: Aether
+name: Biscuit de Mar Dark
 accent: "#AE3F82"
-cursor: "#ffe9c7"
+cursor: "#FFE9C7"
 background: "#1A1515"
 foreground: "#DCC9BC"
 details: darker
@@ -8,19 +8,19 @@ details: darker
 terminal_colors:
   normal:
     black:   "#1A1515"
-    red:     "#f07342"
-    green:   "#959a6b"
-    yellow:  "#e39c45"
-    blue:    "#756d94"
-    magenta: "#7b3d79"
-    cyan:    "#ae3f82"
-    white:   "#dcc9bc"
+    red:     "#F07342"
+    green:   "#768F80"
+    yellow:  "#959A6B"
+    blue:    "#614F76"
+    magenta: "#7B3D79"
+    cyan:    "#756D94"
+    white:   "#DCC9BC"
   bright:
-    black:   "#2d2424"
-    red:     "#cf223e"
-    green:   "#959a6b"
-    yellow:  "#e39c45"
-    blue:    "#756d94"
-    magenta: "#7b3d79"
-    cyan:    "#ae3f82"
-    white:   "#ffe9c7"
+    black:   "#725A5A"
+    red:     "#F07342"
+    green:   "#768F80"
+    yellow:  "#959A6B"
+    blue:    "#614F76"
+    magenta: "#7B3D79"
+    cyan:    "#756D94"
+    white:   "#CF223E"

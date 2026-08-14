@@ -1,0 +1,152 @@
+# Biscuit de Mar Dark — handcrafted Omarchy Quattro shell treatment.
+# Every color is drawn directly from the official Biscuit de Mar Dark palette.
+
+[bar]
+background       = "#1A1515"
+background-alpha = 0.96
+text             = "#DCC9BC"
+active           = "#F07342"
+scale-with-font  = true
+size-horizontal  = 27
+size-vertical    = 29
+
+[hyprland]
+active-border            = "#AE3F82 #AE3F82 #AE3F82 #AE3F82 #E39C45 #AE3F82 #AE3F82 #AE3F82 35deg"
+active-border-foreground = "#FFE9C7 #DCC9BC 35deg"
+active-border-width      = 2
+
+[controls]
+normal-color        = "#9C8181"
+normal-fill-alpha   = 0.06
+normal-border       = "#725A5A"
+normal-border-width = 1
+normal-border-alpha = 0.72
+
+hover-cursor-color        = "#DCC9BC"
+hover-cursor-fill-alpha   = 0.10
+hover-cursor-border       = "#756D94"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.80
+
+focus-color        = "#FFE9C7"
+focus-fill-alpha   = 0.12
+focus-border       = "#AE3F82"
+focus-border-width = 1
+focus-border-alpha = 1.0
+
+selected-color        = "#FFE9C7"
+selected-fill-alpha   = 0.18
+selected-border       = "#AE3F82 #E39C45 35deg"
+selected-border-width = 1
+selected-border-alpha = 0.90
+
+pressed-fill-alpha   = 0.24
+selection-fill-alpha = 0.36
+
+[spacing]
+scale           = 0.96
+scale-with-font = true
+control-gap     = 7
+panel-gap       = 12
+panel-padding   = 16
+popup-padding   = 13
+row-gap         = 7
+row-padding-x   = 11
+
+[font]
+base-size = 12
+
+[popups]
+background       = "#2D2424"
+background-alpha = 0.97
+text             = "#DCC9BC"
+border           = "#AE3F82 #E39C45 35deg"
+border-alpha     = 0.90
+border-width     = 2
+
+[tooltip]
+background       = "#453636"
+background-alpha = 0.98
+text             = "#FFE9C7"
+border           = "#725A5A"
+border-alpha     = 0.92
+border-width     = 1
+
+[notifications]
+background       = "#2D2424"
+background-alpha = 0.97
+text             = "#DCC9BC"
+border           = "#AE3F82 #E39C45 35deg"
+border-alpha     = 0.92
+border-width     = 2
+countdown        = "#E39C45"
+
+[launcher]
+background                = "#2D2424"
+background-alpha          = 0.97
+text                      = "#9C8181"
+border                    = "#AE3F82 #E39C45 35deg"
+border-alpha              = 0.94
+border-width              = 2
+scrim                     = "#1A1515"
+scrim-alpha               = 0.68
+selected-background       = "#453636"
+selected-background-alpha = 0.92
+selected-text             = "#FFE9C7"
+selected-border           = "#AE3F82 #E39C45 35deg"
+selected-border-alpha     = 0.86
+selected-border-width     = 1
+
+[menu]
+background                = "#2D2424"
+background-alpha          = 0.98
+text                      = "#9C8181"
+border                    = "#AE3F82 #E39C45 35deg"
+border-alpha              = 0.94
+border-width              = 2
+scrim                     = "#1A1515"
+scrim-alpha               = 0.64
+selected-background       = "#453636"
+selected-background-alpha = 0.92
+selected-text             = "#FFE9C7"
+selected-border           = "#AE3F82 #E39C45 35deg"
+selected-border-alpha     = 0.82
+selected-border-width     = 1
+
+[polkit]
+background       = "#2D2424"
+background-alpha = 0.98
+text             = "#DCC9BC"
+text-error       = "#F07342"
+border           = "#AE3F82 #E39C45 35deg"
+border-error     = "#F07342"
+border-alpha     = 0.96
+border-width     = 2
+scrim            = "#1A1515"
+scrim-alpha      = 0.72
+accent           = "#AE3F82"
+
+[lock]
+background       = "#2D2424"
+background-alpha = 0.94
+text             = "#FFE9C7"
+placeholder      = "#9C8181"
+text-error       = "#F07342"
+border           = "#725A5A"
+border-active    = "#AE3F82 #E39C45 35deg"
+border-error     = "#F07342"
+border-alpha     = 0.96
+border-width     = 2
+selection        = "#AE3F82"
+selection-alpha  = 0.48
+
+[image-picker]
+scrim                   = "#1A1515"
+scrim-alpha             = 0.72
+text                    = "#FFE9C7"
+selected-border         = "#AE3F82 #E39C45 35deg"
+selected-border-alpha   = 1.0
+selected-border-width   = 2
+unselected-border       = "#725A5A"
+unselected-border-alpha = 0.78
+unselected-border-width = 1

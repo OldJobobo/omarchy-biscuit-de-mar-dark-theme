@@ -47,23 +47,23 @@
   --base0E: #7B3D79;
   --base0F: #AE3F82;
 
-  /* Terminal-style compatibility mapping */
+  /* Canonical Base16 -> ANSI compatibility mapping */
   --color00: var(--base00);
   --color01: var(--base08);
-  --color02: var(--base0A);
-  --color03: var(--base09);
-  --color04: var(--base0C);
+  --color02: var(--base0B);
+  --color03: var(--base0A);
+  --color04: var(--base0D);
   --color05: var(--base0E);
-  --color06: var(--base0F);
+  --color06: var(--base0C);
   --color07: var(--base05);
   --color08: var(--base03);
-  --color09: var(--base07);
-  --color10: var(--base0A);
-  --color11: var(--base09);
-  --color12: var(--base0C);
+  --color09: var(--base08);
+  --color10: var(--base0B);
+  --color11: var(--base0A);
+  --color12: var(--base0D);
   --color13: var(--base0E);
-  --color14: var(--base0F);
-  --color15: var(--base06);
+  --color14: var(--base0C);
+  --color15: var(--base07);
 
   /* Biscuit semantic tokens */
   --biscuit-ink: var(--color00);
