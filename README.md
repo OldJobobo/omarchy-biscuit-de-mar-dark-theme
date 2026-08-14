@@ -1,6 +1,6 @@
 # Omarchy Biscuit de Mar Dark Theme
 
-Biscuit de Mar dark is a colorscheme by [abb3v](https://github.com/abb3v/abb3v) I have applied it to this Omarchy theme and canonized the color asignments to be as official as possible. [abb3v](https://github.com/abb3v/abb3v) describes the de Mar varient as follows:
+Biscuit de Mar Dark is a color scheme by [abb3v](https://github.com/abb3v/abb3v), adapted here as an Omarchy theme with color assignments kept as close to the official palette as possible. The de Mar variant is described as follows:
 
 "Biscuit de Mar - "Biscuit from the Sea" - is what happens when Biscoito ventures too close to the shoreline! Imagine our brave little biscuit getting caught in the gentle waves. As the water washes over him, his colors become softer, more muted, and take on a sandy, coastal quality. The result is a palette with a washed-out, serene character that's perfect for designs requiring a more subtle, relaxed aesthetic."
 
@@ -15,8 +15,6 @@ Use the Omarchy theme installer:
 ```bash
 omarchy-theme-install https://github.com/OldJobobo/omarchy-biscuit-de-mar-dark-theme
 ```
-
-
 
 ## Wallpapers
 

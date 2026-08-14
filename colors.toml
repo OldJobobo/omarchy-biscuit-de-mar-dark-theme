@@ -58,3 +58,30 @@
 #    \: \  \ \  \:\_\ \ \\::(_)  \ \\:\_\ \ \\::(_)  \ \\:\_\ \ \ 
 #     \_____\/   \_____\/ \_______\/ \_____\/ \_______\/ \_____\/ 
 #                                                                 
+
+# Omarchy 4 semantic palette roles. Keep these aligned with color0-color15.
+mode = "dark"
+lighter_background = "#1A1515"
+dark_background = "#141010"
+darker_background = "#0d0b0b"
+selection = "#DCC9BC"
+muted = "#453636"
+dark_foreground = "#453636"
+light_foreground = "#DCC9BC"
+bright_foreground = "#ffe9c7"
+red = "#F07342"
+green = "#959A6B"
+yellow = "#E39C45"
+blue = "#756D94"
+magenta = "#7B3D79"
+cyan = "#AE3F82"
+orange = "#E39C45"
+brown = "#724e23"
+bright_red = "#CF223E"
+bright_green = "#959A6B"
+bright_yellow = "#E39C45"
+bright_blue = "#756D94"
+bright_magenta = "#7B3D79"
+bright_cyan = "#AE3F82"
+active_border_color = "#AE3F82"
+active_tab_background = "#AE3F82"
